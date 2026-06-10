@@ -1,0 +1,69 @@
+Prompt 1
+
+What is the purpose of the canvas array in this project?
+
+Response:
+The canvas array acts as the drawing area of the graphics editor. It is a 2D character matrix where all shapes such as lines, rectangles, triangles, and circles are displayed. Initially, the canvas is filled with underscores (_) and gets updated whenever a new object is drawn.
+
+Prompt 2
+
+Why is a structure used in this program?
+
+Response:
+A structure is used to store information about graphical objects. Each object contains details such as its ID, type, coordinates, width, height, and radius. This makes it easy to manage multiple shapes in the editor.
+
+Prompt 3
+
+How does the program draw a line?
+
+Response:
+The program uses the drawLineCanvas() function. It checks whether the line is horizontal or vertical and then marks the required positions on the canvas using the * character.
+
+Prompt 4
+
+Why is a unique ID assigned to every object?
+
+Response:
+Each object is assigned a unique ID so that it can be identified easily. The ID helps the user modify or delete a specific shape without affecting other objects.
+
+Prompt 5
+
+What is the purpose of the redrawAll() function?
+
+Response:
+The redrawAll() function clears the canvas and redraws every stored object. This ensures that any modifications or deletions are correctly reflected on the screen.
+
+Prompt 6
+
+How is a rectangle created in this graphics editor?
+
+Response:
+A rectangle is created by entering the starting coordinates along with its width and height. The program then fills the specified area on the canvas using the * symbol.
+
+Prompt 7
+
+What happens when an object is deleted?
+
+Response:
+When an object is deleted, the program first searches for its ID. After finding it, the object is removed from the array, the remaining objects are shifted, and the canvas is redrawn to update the display.
+
+Prompt 8
+
+How does the modify feature work?
+
+Response:
+The modify feature allows the user to change the properties of an existing object. After entering the object's ID, new values are provided and the canvas is refreshed with the updated shape.
+
+Prompt 9
+
+What concepts of Advanced C are used in this project?
+
+Response:
+This project uses structures, arrays, functions, switch-case statements, loops, user-defined data types, and dynamic management of graphical objects. These concepts help organize the program efficiently.
+
+Prompt 10
+
+What did I learn from developing this project?
+
+Response:
+Through this project, I learned how to manage complex data using structures, create modular programs using functions, handle user interaction through menus, and implement basic computer graphics using a 2D array. I also understood how object management techniques such as adding, modifying, and deleting can be implemented in C programming.
